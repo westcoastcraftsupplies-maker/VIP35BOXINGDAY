@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP Boxing Week - Extra 35% Off | West Coast Craft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #C41E3A;
+            --secondary-gold: #D4AF37;
+            --accent-green: #1B5E20;
+            --dark-color: #1a1a1a;
+            --light-cream: #FFF8F3;
+            --cream-bg: #FAF5F0;
+            --success-color: #4CAF50;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, var(--cream-bg) 0%, #F5EFE7 100%);
+            color: var(--dark-color);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* ===== ANIMATED BACKGROUND DECORATION ===== */
+        .background-decoration {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.08;
+        }
+
+        .background-decoration::before,
+        .background-decoration::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            animation: float 25s infinite ease-in-out;
+        }
+
+        .background-decoration::before {
+            width: 400px;
+            height: 400px;
+            top: -100px;
+            right: -100px;
+            background: var(--primary-red);
+            animation-delay: 0s;
+        }
+
+        .background-decoration::after {
+            width: 500px;
+            height: 500px;
+            bottom: -150px;
+            left: -150px;
+            background: var(--secondary-gold);
+            animation-delay: 12s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(80px, 80px) rotate(120deg); }
+            66% { transform: translate(-60px, 40px) rotate(240deg); }
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            padding: 24px 0;
+            text-align: center;
+            background: white;
+            border-bottom: 2px solid #f0f0f0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .craftera-logo {
+            height: 40px;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .boxing-week-badge {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: url('boxing-day-banner.png') center/cover no-repeat;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            animation: fadeIn 1s ease-out 0.3s both;
+            position: relative;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 600px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== EMAIL CAPTURE SECTION ===== */
+        .email-capture {
+            max-width: 600px;
+            margin: 0 auto 80px;
+            background: white;
+            padding: 48px;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(196, 30, 58, 0.12);
+            animation: scaleIn 0.8s ease-out 1s both;
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .email-capture h2 {
+            font-family: 'Unbounded', cursive;
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 16px;
+            color: var(--dark-color);
+        }
+
+        .email-capture p {
+            font-size: 15px;
+            margin-bottom: 24px;
+            color: #666;
+            font-weight: 300;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        #emailInput {
+            width: 100%;
+            padding: 16px;
+            font-size: 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-family: 'Outfit', sans-serif;
+            transition: all 0.3s ease;
+            background: #fafafa;
+        }
+
+        #emailInput:focus {
+            outline: none;
+            border-color: var(--primary-red);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(196, 30, 58, 0.08);
+        }
+
+        #emailInput::placeholder {
+            color: #999;
+        }
+
+        #submitButton {
+            width: 100%;
+            padding: 16px;
+            font-size: 16px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary-red) 0%, #a01830 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        #submitButton:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(196, 30, 58, 0.25);
+        }
+
+        #submitButton:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        .error-message {
+            color: var(--primary-red);
+            font-size: 14px;
+            margin-top: 12px;
+            opacity: 0;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            display: none;
+        }
+
+        .error-message.show {
+            opacity: 1;
+            transform: translateY(0);
+            display: block;
+        }
+
+        /* ===== DISCOUNT CODE REVEAL ===== */
+        .discount-code-reveal {
+            max-width: 600px;
+            margin: 0 auto 80px;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 48px;
+            border-radius: 24px;
+            border: 2px solid var(--success-color);
+            text-align: center;
+            opacity: 0;
+            transform: scale(0.95);
+            transition: all 0.5s ease;
+            display: none;
+        }
+
+        .discount-code-reveal.show {
+            display: block;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .discount-code-reveal h3 {
+            font-family: 'Unbounded', cursive;
+            font-size: 20px;
+            color: var(--accent-green);
+            margin-bottom: 16px;
+        }
+
+        .code-box {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            margin: 24px 0;
+            border: 2px dashed var(--success-color);
+        }
+
+        .code-text {
+            font-size: 28px;
+            font-weight: 900;
+            font-family: 'Unbounded', cursive;
+            color: var(--primary-red);
+            letter-spacing: 2px;
+        }
+
+        /* ===== GIVEAWAY SECTION ===== */
+        .giveaway-section {
+            padding: 80px 0;
+            background: white;
+            margin-bottom: 60px;
+            border-radius: 24px;
+            display: none;
+        }
+
+        .giveaway-section.show {
+            display: block;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .giveaway-content {
+            text-align: center;
+            padding: 60px 40px;
+        }
+
+        .giveaway-icon {
+            font-size: 64px;
+            margin-bottom: 24px;
+        }
+
+        .giveaway-content h2 {
+            font-family: 'Unbounded', cursive;
+            font-size: 40px;
+            font-weight: 900;
+            margin-bottom: 16px;
+            color: var(--dark-color);
+        }
+
+        .giveaway-badge {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 32px;
+        }
+
+        .scoreboard {
+            background: #f5f5f5;
+            padding: 24px;
+            border-radius: 12px;
+            margin: 32px 0;
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--dark-color);
+            border-left: 4px solid var(--primary-red);
+        }
+
+        .scoreboard span {
+            color: var(--primary-red);
+            font-size: 32px;
+            font-weight: 900;
+        }
+
+        .giveaway-tasks {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin: 40px 0;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .task-button {
+            padding: 18px 24px;
+            font-size: 16px;
+            font-weight: 700;
+            background: var(--dark-color);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .task-button:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            background: #333;
+        }
+
+        .task-button:disabled {
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+            color: #155724;
+            cursor: not-allowed;
+        }
+
+        .success-message {
+            display: none;
+            margin-top: 32px;
+            padding: 24px 20px;
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+            border: 2px solid var(--success-color);
+            border-radius: 12px;
+            color: #0c3818;
+            font-weight: 700;
+            font-size: 18px;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        /* ===== PRODUCTS SECTION ===== */
+        .products-section {
+            padding: 80px 0;
+            display: none;
+        }
+
+        .products-section.show {
+            display: block;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .section-title {
+            font-family: 'Unbounded', cursive;
+            font-size: clamp(32px, 6vw, 56px);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 16px;
+            color: var(--dark-color);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            font-weight: 300;
+            margin-bottom: 60px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-bottom: 60px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 240px;
+            background: linear-gradient(135deg, #f0f7fa 0%, #e8f4f9 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: var(--primary-red);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .product-info {
+            padding: 24px;
+        }
+
+        .product-title {
+            font-family: 'Unbounded', cursive;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--dark-color);
+            min-height: 48px;
+            display: flex;
+            align-items: center;
+        }
+
+        .product-price {
+            margin-bottom: 20px;
+        }
+
+        .original-price {
+            font-size: 14px;
+            color: #999;
+            text-decoration: line-through;
+            margin-right: 12px;
+        }
+
+        .sale-price {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--primary-red);
+        }
+
+        .shop-button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, var(--primary-red) 0%, #a01830 100%);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-family: 'Outfit', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .shop-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(196, 30, 58, 0.25);
+        }
+
+        .view-all-button {
+            display: block;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 18px 48px;
+            background: var(--dark-color);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .view-all-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            background: #333;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--dark-color);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        footer p {
+            font-size: 14px;
+            margin-bottom: 8px;
+            opacity: 0.8;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--secondary-gold);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.7;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 0 60px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero-subtitle {
+                font-size: 18px;
+            }
+
+            .email-capture {
+                padding: 32px 24px;
+                margin-bottom: 60px;
+            }
+
+            .giveaway-content {
+                padding: 40px 20px;
+            }
+
+            .giveaway-content h2 {
+                font-size: 28px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .task-button {
+                font-size: 14px;
+                padding: 14px 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 16px 0;
+            }
+
+            .boxing-week-badge {
+                font-size: 10px;
+                padding: 6px 14px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .email-capture {
+                padding: 24px 16px;
+                margin-bottom: 40px;
+            }
+
+            .email-capture h2 {
+                font-size: 20px;
+            }
+
+            .giveaway-content {
+                padding: 30px 16px;
+            }
+
+            .giveaway-content h2 {
+                font-size: 24px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .product-title {
+                font-size: 16px;
+            }
+
+            .sale-price {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background-decoration"></div>
+
+    <div class="container">
+        <!-- ===== HEADER ===== -->
+        <header>
+            <div class="header-content">
+                <svg class="craftera-logo" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+                    <text x="10" y="45" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#C41E3A">
+                        Craftera
+                    </text>
+                </svg>
+                <div class="boxing-week-badge">🥊 VIP BOXING WEEK • EXTRA 35% OFF</div>
+            </div>
+        </header>
+
+        <main>
+            <!-- ===== HERO SECTION (BANNER) ===== -->
+            <section class="hero">
+            </section>
+
+            <!-- ===== EMAIL CAPTURE ===== -->
+            <section class="email-capture">
+                <h2>Claim Your VIP Deal</h2>
+                <p>Enter your email to unlock exclusive Boxing Week pricing and instant entry to win a $50 Gift Card.</p>
+                <form id="emailForm">
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            id="emailInput" 
+                            placeholder="your@email.com" 
+                            required
+                        >
+                    </div>
+                    <button type="submit" id="submitButton">Unlock VIP Access & Enter Giveaway</button>
+                    <div class="error-message" id="errorMessage">Please enter a valid email address</div>
+                </form>
+            </section>
+
+            <!-- ===== DISCOUNT CODE REVEAL ===== -->
+            <section class="discount-code-reveal" id="discountCodeReveal">
+                <h3>✨ Your VIP Code ✨</h3>
+                <p>Use this code at checkout for an additional discount:</p>
+                <div class="code-box">
+                    <div class="code-text">BOXING35VIP</div>
+                </div>
+                <p>✔ All items are FINAL SALE<br>
+                ✔ Discount cannot be applied to past orders<br>
+                <br>
+                🚚 FREE SHIPPING on orders $500+ during Boxing Week<br>
+                (Free shipping on $300+ returns after the sale!)<br>
+                <br>
+                ⏰ Hurry — offer ends December 27th or while supplies last!</p>
+            </section>
+
+            <!-- ===== GIVEAWAY SECTION ===== -->
+            <section class="giveaway-section" id="giveawaySection">
+                <div class="container">
+                    <div class="giveaway-content">
+                        <div class="giveaway-icon">🎁</div>
+                        <h2>Win a $50 Gift Card!</h2>
+                        <div class="giveaway-badge">2 Easy Steps</div>
+
+                        <div class="scoreboard">
+                            Your Entries: <span id="score">0</span>/2
+                        </div>
+
+                        <div class="giveaway-tasks">
+                            <button 
+                                class="task-button" 
+                                id="facebook-page-button"
+                                data-task-id="facebook-page"
+                            >
+                                👍 Follow Our Facebook Page
+                            </button>
+                            <button 
+                                class="task-button" 
+                                id="facebook-group-button"
+                                data-task-id="facebook-group"
+                            >
+                                👥 Join Our Facebook Group
+                            </button>
+                        </div>
+
+                        <div class="success-message" id="successMessage">
+                            ✨ Congratulations! You're Entered to Win! ✨
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PRODUCTS SECTION ===== -->
+            <section class="products-section" id="productsSection">
+                <div class="container">
+                    <h2 class="section-title">All VIP Deals - 35% Off</h2>
+                    <p class="section-subtitle">Complete Selection of Boxing Week Specials</p>
+
+                    <div class="products-grid" id="productsGrid"></div>
+
+                    <a href="https://www.westcoastcraft.ca/collections/take-extra-35-off-boxing-day" class="view-all-button">
+                        Shop All Deals on West Coast Craft
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2024 Craftera Wholesale LTD. All rights reserved.</p>
+        <p>Proudly 100% Indigenous-Owned & Based in Langley, BC</p>
+        <div class="footer-links">
+            <a href="https://www.westcoastcraft.ca/pages/shipping-policy">Shipping</a>
+            <a href="https://www.westcoastcraft.ca/pages/return-policy">Returns</a>
+            <a href="https://www.westcoastcraft.ca/pages/contact">Contact</a>
+            <a href="https://www.westcoastcraft.ca/pages/privacy-policy">Privacy</a>
+        </div>
+    </footer>
+
+    <script>
+        // ===== EMAIL FORM HANDLING =====
+        const emailForm = document.getElementById('emailForm');
+        const emailInput = document.getElementById('emailInput');
+        const submitButton = document.getElementById('submitButton');
+        const errorMessage = document.getElementById('errorMessage');
+        const discountCodeReveal = document.getElementById('discountCodeReveal');
+        const giveawaySection = document.getElementById('giveawaySection');
+        const productsSection = document.getElementById('productsSection');
+
+        /**
+         * Validate email format
+         * @param {string} email - Email to validate
+         * @returns {boolean} - True if valid
+         */
+        function validateEmail(email) {
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailPattern.test(email);
+        }
+
+        /**
+         * Handle email form submission
+         */
+        emailForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const emailValue = emailInput.value.trim();
+            
+            // Validate email
+            if (!validateEmail(emailValue)) {
+                errorMessage.classList.add('show');
+                emailInput.focus();
+                return;
+            }
+            
+            // Clear error
+            errorMessage.classList.remove('show');
+            
+            // Show loading state
+            submitButton.disabled = true;
+            submitButton.textContent = 'Processing...';
+            
+            // Send email to backend
+            fetch('/api/email-subscribe', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    email: emailValue,
+                    source: 'boxing_week_campaign'
+                })
+            })
+            .then(response => {
+                if (!response.ok) {
+                    // Still show success even if backend fails (fail gracefully)
+                    console.log('Backend response not ok, but continuing');
+                }
+                return response.json().catch(() => ({}));
+            })
+            .then(data => {
+                // Store email locally
+                localStorage.setItem('user_email_giveaway', emailValue);
+                console.log('Email captured:', emailValue);
+                
+                // Show discount code reveal
+                discountCodeReveal.classList.add('show');
+                
+                // Show giveaway and products
+                giveawaySection.classList.add('show');
+                productsSection.classList.add('show');
+                
+                // Update button
+                submitButton.textContent = 'Code Revealed! ✓';
+                submitButton.style.background = 'var(--success-color)';
+                
+                // Smooth scroll to giveaway
+                giveawaySection.scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'start' 
+                });
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                // Still show success to user even if request fails
+                localStorage.setItem('user_email_giveaway', emailValue);
+                discountCodeReveal.classList.add('show');
+                giveawaySection.classList.add('show');
+                productsSection.classList.add('show');
+                submitButton.textContent = 'Code Revealed! ✓';
+                submitButton.style.background = 'var(--success-color)';
+                giveawaySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Clear error on input
+        emailInput.addEventListener('input', function() {
+            errorMessage.classList.remove('show');
+        });
+
+        // ===== PRODUCT GRID LOGIC =====
+        const productsGrid = document.getElementById('productsGrid');
+
+        /**
+         * PASTE YOUR ACTUAL PRODUCT LIST HERE
+         * Format: { name: string, originalPrice: number (CAD) }
+         */
+        const productList = [
+            { name: '20 oz Sublimation Skinny Tumbler', originalPrice: 9.00 },
+            { name: 'Christmas MDF Ornament - Round', originalPrice: 2.00 },
+            { name: '15 oz White Sublimation Mug', originalPrice: 5.00 },
+            { name: 'Frosted Glass Can Tumbler (16oz)', originalPrice: 9.00 },
+            { name: 'Holiday Sublimation Tote Bag', originalPrice: 6.00 },
+            { name: 'Stainless Steel Water Bottle', originalPrice: 12.00 },
+            { name: 'Sublimation Apron - Premium', originalPrice: 14.00 },
+            { name: 'Santa Hat Sublimation Keychain', originalPrice: 3.50 }
+        ];
+
+        /**
+         * Calculate 35% discount
+         * @param {number} originalPrice - Original price
+         * @returns {string} - Formatted discounted price
+         */
+        function calculateDiscountedPrice(originalPrice) {
+            const discountedAmount = originalPrice * 0.65;
+            return discountedAmount.toFixed(2);
+        }
+
+        /**
+         * Render product grid
+         */
+        function renderProductGrid() {
+            productsGrid.innerHTML = '';
+
+            productList.forEach((product, index) => {
+                const dealPrice = calculateDiscountedPrice(product.originalPrice);
+                const originalPriceFormatted = product.originalPrice.toFixed(2);
+
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.innerHTML = `
+                    <div class="product-image">
+                        <span style="font-size: 48px;">🎁</span>
+                        <span class="product-badge">Save 35%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">${product.name}</h3>
+                        <div class="product-price">
+                            <span class="original-price">$${originalPriceFormatted}</span>
+                            <span class="sale-price">$${dealPrice}</span>
+                        </div>
+                        <a href="https://www.westcoastcraft.ca/collections/take-extra-35-off-boxing-day" class="shop-button">
+                            Shop Now
+                        </a>
+                    </div>
+                `;
+
+                productsGrid.appendChild(productCard);
+            });
+        }
+
+        // ===== GIVEAWAY LOGIC =====
+        const scoreDisplay = document.getElementById('score');
+        const successMessage = document.getElementById('successMessage');
+        const facebookPageButton = document.getElementById('facebook-page-button');
+        const facebookGroupButton = document.getElementById('facebook-group-button');
+        const completedTasks = new Set();
+
+        /**
+         * Update giveaway score
+         */
+        function updateGiveawayScore() {
+            const currentScore = completedTasks.size;
+            scoreDisplay.textContent = currentScore;
+
+            if (currentScore === 2) {
+                successMessage.classList.add('show');
+            }
+        }
+
+        /**
+         * Handle task button clicks
+         * @param {Event} event - Click event
+         * @param {string} taskId - Task identifier
+         * @param {string} taskUrl - External link URL
+         */
+        function handleTaskClick(event, taskId, taskUrl) {
+            if (completedTasks.has(taskId)) {
+                return;
+            }
+
+            // Open link in new tab
+            window.open(taskUrl, '_blank');
+
+            // Mark as completed
+            completedTasks.add(taskId);
+            event.target.innerHTML = '✅ Completed';
+            event.target.disabled = true;
+
+            updateGiveawayScore();
+        }
+
+        // Facebook button listeners
+        facebookPageButton.addEventListener('click', function(event) {
+            handleTaskClick(event, 'facebook-page', 'https://www.facebook.com/crafterablanks');
+        });
+
+        facebookGroupButton.addEventListener('click', function(event) {
+            handleTaskClick(event, 'facebook-group', 'https://www.facebook.com/groups/westcoastcraftsupplies');
+        });
+
+        // Initialize on page load
+        renderProductGrid();
+    </script>
+
+</body>
+</html>
